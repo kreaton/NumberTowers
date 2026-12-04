@@ -75,6 +75,10 @@ powershell -File tools/make-icons.ps1
 | `src/NumberTowers/wwwroot/index.html` | Host page, loading screen and home-screen metadata |
 | `tools/make-icons.ps1` | Generates the app icons |
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each deployed version. It is rebuilt from the commit history after every deploy (`.github/workflows/changelog.yml`).
+
 ## License & Authorship
 
 This project is distributed under the terms of the [MIT License](LICENSE).
